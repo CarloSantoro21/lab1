@@ -1,4 +1,5 @@
-"""Lab 1 - Analisis de registros de colaboracion entre estudiantes."""
+# Lab 1 - Analisis de registros de colaboracion entre estudiantes.
+# BY CARLO
 
 from itertools import combinations
 
@@ -13,7 +14,7 @@ collaborations = [
 
 
 def unique_students(records):
-    """Task 2: conjunto de todos los estudiantes unicos."""
+    # T2: conjunto de todos los estudiantes unicos.
     students = set()
     for record in records:
         students.update(record)
@@ -21,7 +22,7 @@ def unique_students(records):
 
 
 def collaboration_frequency(records):
-    """Task 3: cuantas veces colaboro junto cada par de estudiantes."""
+    # T3: cuantas veces colaboro junto cada par de estudiantes.
     frequency = {}
     for record in records:
         for pair in combinations(sorted(set(record)), 2):
